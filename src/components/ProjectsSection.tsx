@@ -38,6 +38,10 @@ export function ProjectsSection() {
             >
               Selected Engineering Work
             </h2>
+            <p aria-live="polite" className="mt-1.5 text-xs text-slate-400">
+              Showing {visibleProjects.length} of {PROJECTS_DATA.length} projects
+              {selectedCategory !== 'All' ? ` in ${selectedCategory}` : ''}
+            </p>
           </div>
 
           <div

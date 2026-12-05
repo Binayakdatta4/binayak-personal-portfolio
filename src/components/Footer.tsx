@@ -12,6 +12,10 @@ export function Footer() {
           <p className="mt-1 text-xs text-slate-400">
             &copy; {currentYear} {PROFILE_INFO.name}. All rights reserved.
           </p>
+          <p className="mt-1.5 inline-flex items-center gap-1.5 rounded-full border border-indigo-500/25 bg-indigo-500/10 px-2.5 py-0.5 text-[11px] font-medium text-indigo-300">
+            <span className="h-1.5 w-1.5 rounded-full bg-indigo-400" aria-hidden="true" />
+            Portfolio Updated — December 2026
+          </p>
         </div>
 
         <div className="flex flex-wrap items-center gap-5 text-xs text-slate-400">
