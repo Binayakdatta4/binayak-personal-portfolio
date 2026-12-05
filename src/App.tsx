@@ -119,6 +119,13 @@ export default function App() {
           lastFilename={lastResumeFilename}
         />
         <ContactSection />
+
+        <div className="text-center py-6">
+          <p className="text-sm text-blue-500 font-semibold">
+            Portfolio Updated — December 2026
+          </p>
+        </div>
+
       </main>
 
       <Footer />
