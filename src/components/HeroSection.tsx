@@ -1,4 +1,4 @@
-import { ArrowDownRight, Download, Check, Github, Linkedin, Mail } from 'lucide-react';
+import { ArrowDownRight, Download, Check, Github, Linkedin, Mail, MapPin } from 'lucide-react';
 import { CONTACT_INFO, PROFILE_INFO } from '../data/portfolioData';
 import { ResilientImage } from './ResilientImage';
 
@@ -19,6 +19,11 @@ export function HeroSection({ onDownloadResume, resumeDownloaded }: HeroSectionP
           {/* Left Typographic Column */}
           <div className="animate-hero-enter flex flex-col justify-between lg:col-span-7">
             <div>
+              <div className="mb-4 inline-flex items-center gap-2 rounded-full border border-indigo-400/30 bg-indigo-500/10 px-3 py-1 text-xs font-medium text-indigo-200">
+                <span className="h-2 w-2 rounded-full bg-emerald-400" aria-hidden="true" />
+                <span>Open to SWE Internships &amp; Collaborations</span>
+              </div>
+
               <p className="text-sm font-medium tracking-wide text-indigo-300">
                 {PROFILE_INFO.department}
               </p>
@@ -97,6 +102,10 @@ export function HeroSection({ onDownloadResume, resumeDownloaded }: HeroSectionP
                 <Mail className="h-4 w-4 shrink-0" aria-hidden="true" />
                 <span className="break-all sm:break-normal">{CONTACT_INFO.email}</span>
               </a>
+              <span className="inline-flex items-center gap-1.5 text-slate-400">
+                <MapPin className="h-4 w-4 shrink-0 text-indigo-300" aria-hidden="true" />
+                <span>{CONTACT_INFO.location}</span>
+              </span>
             </div>
           </div>
 
